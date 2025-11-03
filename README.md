@@ -1,7 +1,7 @@
 #  Employee Attrition Prediction (HR Analytics)
 
 ###  Objective
-Predict which employees are most likely to leave a company based on HR data — helping organizations take proactive retention measures.
+Predict which employees are most likely to leave a company based on HR data,helping organizations take proactive retention measures.
 
 ---
 
